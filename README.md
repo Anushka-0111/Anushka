@@ -2,7 +2,7 @@
 <br>
 <h4>💻 Electronics & Computer Engineering Student | AI/ML Enthusiast | Tech Explorer</h4>
 <br>
-I'm an engineering student passionate about technology, innovation, and continuous learning.
+I'm an engineering student passionate about technology, innovation, and continuous learning.<br>
 I enjoy exploring both hardware and software and turning ideas into practical projects.
 <br>
 <h4>🌱 Currently Learning</h4> <br>
@@ -14,11 +14,11 @@ I enjoy exploring both hardware and software and turning ideas into practical pr
 🔧 Git & GitHub<br>
 <br>
 <h4>🛠️ Tech Stack </h4> <br>
-Programming <br>
+<b>Programming</b> <br>
 Python|Java|C|C++|JavaScript<br>
-Web & Database <br>
+<b>Web & Database</b> <br>
 HTML|CSS|JavaScript|SQL<br>
-AI & Data<br>
+<b>AI & Data </b><br>
 NumPy|Pandas|Machine Learning<br>
-Tools<br>
+<b>Tools </b> <br>
 Git|GitHub|Canva|VS Code<br>
