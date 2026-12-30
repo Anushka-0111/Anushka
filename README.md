@@ -1,24 +1,92 @@
-<h2>Hey there! 👋 I'm Anushka</h2>
-<br>
-<h4>💻 Electronics & Computer Engineering Student | AI/ML Enthusiast | Tech Explorer</h4>
-<br>
-I'm an engineering student passionate about technology, innovation, and continuous learning.<br>
-I enjoy exploring both hardware and software and turning ideas into practical projects.
-<br>
-<h4>🌱 Currently Learning</h4> <br>
-🤖 Artificial Intelligence & Machine Learning <br>
-🐍 Python & Data Science <br>
-💻 Web Development <br>
-☕ Java & Data Structures <br>
-🇯🇵 Japanese Language — currently learning Japanese and working towards improving my proficiency <br>
-🔧 Git & GitHub<br>
-<br>
-<h4>🛠️ Tech Stack </h4> <br>
-<b>Programming</b> <br>
-Python|Java|C|C++|JavaScript<br>
-<b>Web & Database</b> <br>
-HTML|CSS|JavaScript|SQL<br>
-<b>AI & Data </b><br>
-NumPy|Pandas|Machine Learning<br>
-<b>Tools </b> <br>
-Git|GitHub|Canva|VS Code<br>
+# Hey there! 👋 I'm Anushka
+
+### 💻 Electronics & Computer Engineering Student | Embedded Systems | AI/ML Enthusiast
+
+I'm an Electronics and Computer Engineering student passionate about exploring technology, innovation, and the intersection of hardware and software.
+
+I enjoy learning new technologies, experimenting with microcontrollers, exploring AI-driven solutions, and building practical projects that solve real-world problems.
+
+---
+
+### 🌱 Currently Learning
+
+- 🔧 Embedded Systems & Microcontrollers
+- 📡 VLSI Design
+- 🤖 Artificial Intelligence & Machine Learning
+- 🐍 Python 
+- 💻 Web Development
+- ☕ Java & Data Structures
+- 🌐 Internet of Things (IoT) with Arduino UNO
+- 🇯🇵 Japanese Language
+- 🐙 Git & GitHub
+
+---
+
+### 🛠️ Technical Skills & Tools
+
+**Programming Languages**
+- Python | Java | C | C++ | JavaScript
+
+**Embedded Systems & IoT**
+- Arduino UNO | ESP32 | STM32 | 8051 | RL78
+- Sensors & Actuator Interfacing
+- Embedded C/C++
+- Basic IoT Applications
+
+**Electronics & Industrial Automation**
+- Analog & Digital Electronics
+- Basic PLC Programming
+- Digital Logic Circuits
+- Microcontroller Interfacing
+
+**Databases**
+- MySQL
+- MongoDB
+- DBMS Fundamentals
+
+**Web Development**
+- HTML | CSS | JavaScript
+
+**AI & Data Science**
+- NumPy | Pandas
+- Fundamentals of Machine Learning
+
+**Tools & Platforms**
+- Git | GitHub | Arduino IDE
+- VS Code | Canva
+---
+
+### 🔬 Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Embedded Systems & IoT
+- VLSI and Digital Design
+- Computer Engineering
+- Hardware-Software Integration
+- Intelligent and Smart Systems
+
+---
+
+### 🚀 Projects & Practical Work
+
+I'm continuously working on strengthening my technical foundation through hands-on experiments, academic projects, and independent learning.
+
+Check out my repositories to explore my work!
+
+---
+
+### 🎯 My Goals
+
+- Build meaningful hardware and software projects.
+- Strengthen my programming and problem-solving skills.
+- Explore interdisciplinary research in AI and Computer Engineering.
+- Contribute to innovative technology-driven solutions.
+- Pursue research and higher studies in Computer Engineering.
+
+---
+
+### 🤝 Let's Connect!
+
+I'm always open to learning, collaborating, and connecting with people who share an interest in technology and innovation.
+
+[LinkedIn]() | [GitHub](https://github.com/Anushka-0111)
