@@ -89,4 +89,4 @@ Check out my repositories to explore my work!
 
 I'm always open to learning, collaborating, and connecting with people who share an interest in technology and innovation.
 
-[LinkedIn]() | [GitHub](https://github.com/Anushka-0111)
+[LinkedIn](https://www.linkedin.com/in/anushka-kalekar-b0b689346?utm_source=share_via&utm_content=profile&utm_medium=member_ios) | [GitHub](https://github.com/Anushka-0111)
